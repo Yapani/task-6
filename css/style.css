@@ -1,0 +1,468 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1370px;
+    margin: auto;
+}
+a{
+    text-decoration: none;
+    color: grey;
+}
+.container{
+    padding: 15px;;
+}
+.container ul{
+    list-style: none;
+    padding-right: 50px;
+    font-family: sans-serif;
+    text-transform: capitalize;
+    padding-top: 8px;
+}
+nav{
+    background-color: black;
+}
+nav a{
+    color: white;
+}
+nav .logo{
+    font-size: 30px;
+    padding-left: 50px;
+}
+.logo{
+    text-transform: uppercase;
+    color: white;
+}
+.colored{
+    color: orange;
+
+}
+.d-flex{
+    display: flex;
+}
+.justify-content-between{
+    justify-content: space-between;
+}
+.gap{
+    gap: 30px;
+}
+.overlay{
+    background-color: rgba(0, 0, 0, 0.289);
+}
+.landing{
+    background-image: url(../images/building2.png);
+    background-size:cover;
+    background-position: center;
+    padding: 70px 70px 20px 70px; 
+}
+.left{
+    width: 50%;
+    /* padding: 60px;
+     margin-left: 50px; */
+    font-size: 20px;
+}
+.overlay .landing .left .logo {
+    font-size: 45px;
+    color: white;
+    padding-left: 20px;
+    /* margin-bottom: 5px; */
+}
+.overlay .landing .left .logo h1 .colored{
+    font-weight: 1;
+}
+.overlay .landing .left .text{
+    color: white;
+    padding-left: 20px ;
+}
+.overlay .landing .left .text .brief{
+    margin-top: 5px;
+    font-size: 30px;    
+    /* margin-bottom: 15px; */
+}
+.overlay .landing .left .text .normal{
+    margin: 20px 0;
+    font-size: 15px;
+    color: grey;
+}
+.overlay .landing .text hr{
+    width: 40px;
+    margin:15px 0;
+    color: white;
+    background-color: red;
+}
+.btn{
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 6px 15px;
+    margin:20px;
+}
+.right{
+    margin-right: 150px;
+    width: 300px;
+}
+.landing .right form{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background-color: white;
+    height: 280px;
+}
+.landing .right form h3{
+    text-align: center;
+    background-color: #eee;
+    padding: 10px;
+}
+.landing .right form input{
+    width: 85%;
+    padding: 10px;
+    margin: auto;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+.landing .right form input:focus{
+    outline: none;
+}
+.right form button {
+    width: 100%;
+    padding: 12px;
+    background: #f7941d;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+.uppercase{
+    text-transform: uppercase;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: white;
+    border-bottom: 1px solid grey;
+}
+.footer .social {    
+    margin-left: 100px;
+}     
+
+.footer .social p {    
+    color: grey;
+    width: 70%;
+    margin-top: 3px;
+}
+.footer .icons{
+    gap: 50px;
+    align-items: center;
+    /* text-align: center; */
+    margin-right:100px;
+    font-size: 30px;
+    color: grey;
+}
+a:hover{
+    color: orange;
+}
+/* end of slide 1 */
+
+/* start of slide 2 */
+
+.row2 {
+    background-color: rgba(117, 116, 116, 0.121);
+    padding: 100px;
+}
+.colum p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    font-weight: bold;
+    color: white;
+    width: 100px;
+    background-color: rgba(15, 14, 14, 0.881);
+    padding: 40px 30px;
+    border-bottom: 1px solid white;
+}
+.colum p:hover {
+    background-color: orange;
+}
+.colum-2 {
+    margin-left: 25px;
+    width: 450px;
+}
+.colum-2 p {
+    margin-bottom: 20px;
+    color: rgba(128, 128, 128, 0.587);
+}
+.colum-2 h3 {
+    margin-bottom: 40px;
+
+}
+.colum-2 button {
+    background-color: orange;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+}
+.colum-2 button:hover {
+    background-color: rgba(255, 166, 0, 0.753);
+
+}
+
+/* start slide 3 */
+.row-3 {
+    padding: 100px;
+}
+
+.img-3 img {
+    width: 430px;
+    height: 250px;
+    margin-right: 160px;
+    box-shadow: 12px 12px 12px 5px  rgba(11, 10, 10, 0.527), -12px 12px 12px 5px rgba(11, 10, 10, 0.527);
+
+
+}
+
+.hr-2 {
+    width: 60px;
+    height: 3px;
+    border: none;
+    background-color: orange;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+.item {
+    display: flex;
+    margin: 20px 0;
+}
+
+.icon {
+    width:  40px;
+    height: 40px;
+    border: 2px solid orange;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: orange;
+    margin-right: 15px;
+    flex-shrink: 0;
+}   
+.text h4 {
+    margin: 0 0 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.text p {
+    margin: 0;
+    font-size: 14px;
+    color: grey;
+}
+/* end of slide 3 */
+
+/* start slide 4  */
+.row-4 {
+    padding: 100px;
+    background-color: rgba(117, 116, 116, 0.121);
+    
+}
+.row-4 .pic-section p{
+    color: grey;
+    width: 400px;
+    margin-top: 20px;
+
+}
+.row-4 .img-3{
+    margin-left: 270px;
+}
+/* end of slide 4 */
+
+/* start of slide 5 */
+.row-5 {
+    padding: 100px;
+}
+.row-5 .heading {
+    text-align: center;
+    margin: auto;;
+}
+.row-5 .heading h1 {
+    font-family:'Courier New', Courier, monospace;
+    text-transform: uppercase;
+}
+.row-5 .hr-2{
+    align-items: center;
+    margin: auto;
+    margin-top: 15px;
+    margin-bottom: 20px;   
+}
+.row-5 .heading p {
+    font-size: small;
+    color: grey;
+    width: 300px;
+    margin: auto;
+}
+.sections {
+    text-align: center;
+    margin-top: 80px;
+    margin-left: 30px;
+}
+
+.icon-up {
+    border: 2px solid orange;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    color: orange;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+    flex-shrink: 0;
+
+}
+
+.sections .section {
+    margin: 0 10px;
+}
+
+.p-2 {
+    margin-top: 15px;
+    font-size: 15px;
+    width: 350px;
+    color: rgba(128, 128, 128, 0.644);
+}
+/* end of slide 5  */
+
+/* start of slide 8 */
+.row-8{
+    padding: 30px;
+    text-align: center;
+    background-image: url(../images/building2.png);
+    background-position: center;
+    background-size: cover;
+}
+.row-8 .heading h1{
+    text-transform: uppercase;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 1;
+}
+.row-8 .heading .hr-3{
+    width: 60px;
+    height: 2px;
+    border: none;
+    background-color: white;
+    margin: auto; ;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.row-8 .heading p{
+    color: grey;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+/* end of slide 8 */
+/* start of slide 9 */
+.row-9{
+    padding: 60px;
+    text-align: center;
+}
+.row-9 .heading h1{
+    text-transform: uppercase;
+    color: black;
+    font-family: sans-serif;
+    font-weight: 1;
+}
+.row-9 .heading .hr-4{
+    width: 60px;
+    height: 2px;
+    border: none;
+    background-color: orange;
+    margin: auto; ;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.row-9 .heading p{
+    color: grey;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+form { 
+    display: flex;
+    gap: 50px;
+    /* align-items: center; */
+    margin-left: 20px;
+}
+.row-9 .form .input input, .row-9 .form .subject textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    outline: none;
+}
+.row-9 .form .subject textarea {
+     height: 130.5px;
+     width: 500px;
+}
+.row-9 .form .input input{
+    margin-bottom: 10px;
+    
+}
+.full-width {
+    display: flex;
+    justify-content: center;
+}
+button {
+    background:orange;
+    border: none;
+    padding: 12px 30px;
+    color: white;
+    font-size: 14px;
+    border-radius: 3px;
+    margin-top: 20px;
+}
+button:hover {
+    background: #d97a15;
+}
+/* end of slide 9 */
+
+/* start of footer  */
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    height: 70px;
+}
+footer .social-icons {
+    margin-bottom: 10px;
+}
+footer .social-icons a {
+    color: white;
+    margin: 0 8px;
+    font-size: 18px;
+    text-decoration: none;
+    
+}
+footer .social-icons a:hover {
+    color: orange; 
+}
+footer p {
+    margin: 0;
+    font-size: 14px;
+    color: grey;
+}
+/* end of footer */
+
+
+
+
